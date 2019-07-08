@@ -1,7 +1,7 @@
 # Plugin Configuration
 ## Index
-- [createClan](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugins#createclan)
-- [purgeVerified](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugins#purgeverified)
+- [createClan](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugin-Configuration#createclan)
+- [purgeVerified](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugin-Configuration#cpurgeverified)
 ## createClan
 
 The `!createClan` plugin is a simplified CLI-style mass-channel creator for the creation of clan channels and associative server group. The plugin will set permissions and properties of each channel and can create a clan group which is copied from an existing template group on your server.
