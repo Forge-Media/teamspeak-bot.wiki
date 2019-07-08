@@ -1,4 +1,4 @@
-# Plugins
+# Plugin Configuration
 ## Index
 - [createClan](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugins#createclan)
 - [purgeVerified](https://github.com/Forge-Media/teamspeak-bot/wiki/Plugins#purgeverified)
