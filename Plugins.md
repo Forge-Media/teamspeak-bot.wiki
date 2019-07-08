@@ -1,4 +1,6 @@
 # Plugins
+## Index
+createClan
 
 ## createClan
 
